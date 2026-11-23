@@ -1,0 +1,46 @@
+# screenlock configuration
+# Copy to ~/.config/screenlock/config.toml. Every key is optional.
+
+# strftime-style formats (https://docs.rs/chrono/latest/chrono/format/strftime/).
+time-format = "%H:%M"
+date-format = "%a, %b %d"
+
+# Clock refresh in milliseconds. Below 1000 the clock gains a fractional part
+# (1 digit under 1000, 2 under 100, 3 under 10). Below 100 it is redrawn on
+# every display frame instead of by a timer.
+clock-update-interval = 1000
+
+# Hide the password form (and the pointer) after idle-timeout seconds without
+# input. Any key, or moving the pointer more than 10px, shows it again.
+idle-hide = false
+idle-timeout = 15
+# Start with the form hidden.
+start-hidden = false
+
+# Shown left of the password field ("label") or inside it while it is empty
+# ("placeholder"). An empty string hides it.
+prompt = "󰌾"
+prompt-style = "label"
+
+# Shell commands run once the session is locked / after it is unlocked.
+#lock-command = ""
+#unlock-command = ""
+
+# PAM service. Defaults to `screenlock` when /etc/pam.d/screenlock exists,
+# otherwise `login`.
+#pam-service = "screenlock"
+
+[theme]
+font = "JetBrainsMono Nerd Font"
+background = "#000000"
+foreground = "#ffffff"
+# Sizes in logical pixels.
+clock-size = 48
+date-size = 16
+status-size = 14
+caret = "#ffffff"
+underline = "rgba(255, 255, 255, 0.3)"
+prompt = "rgba(255, 255, 255, 0.5)"
+error = "#ff0000"
+# Width of the password underline; defaults to the width of the clock.
+#input-width = 400
